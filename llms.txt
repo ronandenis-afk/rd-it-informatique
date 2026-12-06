@@ -11,7 +11,7 @@
 - Zone d'intervention à domicile : Goven, Guichen, Baulon, Lassy, Mordelles, Bréal-sous-Montfort, Saint-Thurial, Chavagne, Laillé et Bruz (Ille-et-Vilaine, sud-ouest de Rennes) ; assistance à distance partout en France (AnyDesk)
 - Clients : particuliers et professionnels (TPE, artisans, commerçants, professions libérales)
 - Devis gratuit et sans engagement avant toute intervention payante
-- Note Google : 5,0/5 (16 avis, novembre 2026) ; AlloVoisins : 4,8/5
+- Note Google : 5,0/5 (17 avis, décembre 2026) ; AlloVoisins : 4,8/5
 - Points relevés par les clients : réactivité, pédagogie, conseils honnêtes sans pousser à l'achat, prix corrects
 - Facebook : https://www.facebook.com/61582977753235
 - Instagram : https://www.instagram.com/rdit.informatique/
@@ -27,6 +27,7 @@
 - [Assistance à distance (AnyDesk)](https://rd-it-informatique.com/assistance-a-distance.html): Prise en main à distance avec AnyDesk : lien de téléchargement officiel (Windows, Mac, Android, iPhone) et mode d'emploi en 3 étapes.
 - [Réparation PC et smartphone](https://rd-it-informatique.com/reparation.html): Réparation d'ordinateurs portables, PC fixes et smartphones à Goven : écran, batterie, disque, clavier, connecteur de charge. Diagnostic et devis avant réparation.
 - [Récupération de données](https://rd-it-informatique.com/recuperation-donnees.html): Fichiers supprimés, disque dur qui ne répond plus, clé USB ou carte SD illisible : évaluation et récupération de données sur tous supports à Goven.
+- [Transfert de cassettes VHS sur clé USB](https://rd-it-informatique.com/numerisation-cassettes-vhs.html): Numérisation de films de famille sur cassettes VHS, livrés sur clé USB. Tarif dégressif de 14 € à 10 € par cassette.
 - [Windows 11](https://rd-it-informatique.com/windows-11.html): Passage à Windows 11 : vérification de compatibilité, sauvegarde, mise à niveau ou installation propre, transfert de vos fichiers et réglages.
 - [Aide et prise en main](https://rd-it-informatique.com/aide-utilisation.html): Aide à la prise en main d'un ordinateur, d'un smartphone ou d'une tablette : messagerie, photos, démarches en ligne, sécurité. À domicile autour de Goven.
 
