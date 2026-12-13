@@ -43,7 +43,7 @@
   .rdn-card .rdn-x{position:absolute;top:4px;right:6px;background:none;border:0;color:#9fb3c8;font-size:16px;cursor:pointer}
   .rdn-card .rdn-ico{font-size:26px;line-height:1}
   @media (prefers-reduced-motion: reduce){.rdn-garland i{animation:none}}
-  @media (max-width:640px){.rdn-banner{font-size:13px}.rdn-card{left:12px;right:12px;bottom:12px;max-width:none}}
+  @media (max-width:640px){.rdn-banner{font-size:13px}.rdn-card{display:none}}
   `;
   var st = document.createElement('style');
   st.id = 'rdn-style';
