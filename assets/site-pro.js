@@ -131,3 +131,6 @@
   }
   document.addEventListener("visibilitychange", lance);
 })();
+
+// Décor de Noël (s'active seul du 1er déc. au 6 janv.)
+(function(){var s=document.createElement('script');s.src='/assets/noel.js';s.defer=true;document.head.appendChild(s);})();
