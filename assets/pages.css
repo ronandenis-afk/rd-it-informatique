@@ -158,3 +158,11 @@ footer { padding: 2.2rem 0; background: white; border-top: 1px solid var(--line)
   .hero-photo { max-width: 560px; }
   .hero-photo img { aspect-ratio: 16 / 10; }
 }
+
+/* Avis clients sur les pages de services et de communes */
+.avis-duo { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.avis-duo .review-card { margin: 0; padding: 1.4rem; border-radius: 18px; }
+.avis-duo blockquote { margin: 0 0 .9rem; line-height: 1.7; }
+.avis-duo figcaption { font-size: .88rem; }
+@media (max-width: 700px) { .avis-duo { grid-template-columns: 1fr; } }
+.section-intro a[href="index.html#avis"] { text-decoration: underline; }
